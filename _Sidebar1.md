@@ -1,4 +1,5 @@
 * Постановка задачи
+  * [Общая информация](https://github.com/gimalaj1/tss1/wiki/Общая-информация)
   * [Торговля](https://github.com/gimalaj1/tss1/wiki/Торговля)
     * [Продажи](https://github.com/gimalaj1/tss1/wiki/Продажи)
     * [Закупки](https://github.com/gimalaj1/tss1/wiki/Закупки)
