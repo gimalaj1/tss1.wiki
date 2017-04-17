@@ -1,5 +1,7 @@
-* [Торговля](https://github.com/gimalaj1/tss1/wiki/Торговля)
-  * [Продажи](https://github.com/gimalaj1/tss1/wiki/Продажи)
-  * [Закупки](https://github.com/gimalaj1/tss1/wiki/Закупки)
-* [Услуги](https://github.com/gimalaj1/tss1/wiki/Услуги)
-* [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
+* Постановка задачи
+  * [Торговля](https://github.com/gimalaj1/tss1/wiki/Торговля)
+    * [Продажи](https://github.com/gimalaj1/tss1/wiki/Продажи)
+    * [Закупки](https://github.com/gimalaj1/tss1/wiki/Закупки)
+  * [Услуги](https://github.com/gimalaj1/tss1/wiki/Услуги)
+  * [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
+* Архитектура решения
