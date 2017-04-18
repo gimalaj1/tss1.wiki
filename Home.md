@@ -1,1 +1,12 @@
-Welcome to the tss1 wiki!
+Документация проекта "Удобная торговля 8.3"
+
+Подробнее о проекте: http://infostart.ru/public/466085/
+
+* Постановка задачи:
+  * [Общая информация](https://github.com/gimalaj1/tss1/wiki/Общая-информация)
+  * [Торговля](https://github.com/gimalaj1/tss1/wiki/Торговля)
+    * [Продажи](https://github.com/gimalaj1/tss1/wiki/Продажи)
+    * [Закупки](https://github.com/gimalaj1/tss1/wiki/Закупки)
+  * [Услуги](https://github.com/gimalaj1/tss1/wiki/Услуги)
+  * [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
+* Архитектура решения:
