@@ -9,6 +9,7 @@
   * [Общие объекты](https://github.com/gimalaj1/tss1/wiki/Общие-объекты)
   * [Продажи](https://github.com/gimalaj1/tss1/wiki/Функциональность.Продажи)
   * [Закупки](https://github.com/gimalaj1/tss1/wiki/Функциональность.Закупки)
+  * [Расчеты](https://github.com/gimalaj1/tss1/wiki/Функциональность.Расчеты)
 * Как начать работать на проекте
   * [Необходимое ПО](https://github.com/gimalaj1/tss1/wiki/Необходимое-ПО)
   * [Порядок разработки и внедрения отдельной функциональности](https://github.com/gimalaj1/tss1/wiki/Порядок-разработки-и-внедрения-отдельной-функциональности)
