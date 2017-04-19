@@ -6,6 +6,7 @@
   * [Услуги](https://github.com/gimalaj1/tss1/wiki/Услуги)
   * [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
 * Архитектура решения
+  * [Общие объекты](https://github.com/gimalaj1/tss1/wiki/Общие-объекты)
 * Как начать работать на проекте
   * [Необходимое ПО](https://github.com/gimalaj1/tss1/wiki/Необходимое-ПО)
   * [Порядок разработки и внедрения отдельной функциональности](https://github.com/gimalaj1/tss1/wiki/Порядок-разработки-и-внедрения-отдельной-функциональности)
