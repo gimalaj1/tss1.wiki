@@ -10,3 +10,4 @@
   * [Услуги](https://github.com/gimalaj1/tss1/wiki/Услуги)
   * [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
 * Архитектура решения:
+  * [Общие объекты](https://github.com/gimalaj1/tss1/wiki/Общие-объекты)
