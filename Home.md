@@ -11,3 +11,5 @@
   * [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
 * Архитектура решения:
   * [Общие объекты](https://github.com/gimalaj1/tss1/wiki/Общие-объекты)
+  * [Функциональность "Продажи"](https://github.com/gimalaj1/tss1/wiki/Функциональность.Продажи)
+  * [Функциональность "Закупки"](https://github.com/gimalaj1/tss1/wiki/Функциональность.Закупки)
