@@ -7,6 +7,7 @@
   * [Склад](https://github.com/gimalaj1/tss1/wiki/Склад)
 * Архитектура решения
   * [Общие объекты](https://github.com/gimalaj1/tss1/wiki/Общие-объекты)
+  * [Подсистемы](https://github.com/gimalaj1/tss1/wiki/Подсистемы)
   * [Продажи](https://github.com/gimalaj1/tss1/wiki/Функциональность.Продажи)
   * [Закупки](https://github.com/gimalaj1/tss1/wiki/Функциональность.Закупки)
   * [Склад](https://github.com/gimalaj1/tss1/wiki/Функциональность.Склад)
