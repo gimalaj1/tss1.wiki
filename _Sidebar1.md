@@ -10,7 +10,7 @@
   * [Закупки](https://github.com/gimalaj1/tss1/wiki/Подсистема.Закупки)
   * [Склад](https://github.com/gimalaj1/tss1/wiki/Подсистема.Склад)
   * [Финансы](https://github.com/gimalaj1/tss1/wiki/Подсистема.Финансы)
-  * [Нормативно-справочная информация](https://github.com/gimalaj1/tss1/wiki/Подсистема.НСИ)
+  * [НСИ](https://github.com/gimalaj1/tss1/wiki/Подсистема.НСИ)
   * [Отчеты](https://github.com/gimalaj1/tss1/wiki/Подсистема.Отчеты)
 * Работа на проекте
   * [Инструкция по работе с github.com](https://github.com/gimalaj1/tss1/wiki/Инструкция-по-работе-с-гитхабом)
