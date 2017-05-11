@@ -13,5 +13,5 @@
   * [НСИ](https://github.com/gimalaj1/tss1/wiki/Подсистема.НСИ)
   * [Отчеты](https://github.com/gimalaj1/tss1/wiki/Подсистема.Отчеты)
 * Работа на проекте
-  * [Инструкция по работе с github.com](https://github.com/gimalaj1/tss1/wiki/Инструкция-по-работе-с-гитхабом)
+  * [Необходимое-ПО](https://github.com/gimalaj1/tss1/wiki/Необходимое-ПО)
   * [Порядок внесения изменений](https://github.com/gimalaj1/tss1/wiki/Порядок-внесения-изменений-в-конфигурацию)
