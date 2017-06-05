@@ -13,7 +13,7 @@
   * [НСИ](https://github.com/gimalaj1/tss1/wiki/Подсистема.НСИ)
   * [Отчеты](https://github.com/gimalaj1/tss1/wiki/Подсистема.Отчеты)
 * Работа на проекте
-  * [Схема работы](https://github.com/gimalaj1/tss1/wiki/Порядок-разработки-конфигурации)
+  * [Порядок разработки конфигурации](https://github.com/gimalaj1/tss1/wiki/Порядок-разработки-конфигурации)
   * [Необходимое ПО](https://github.com/gimalaj1/tss1/wiki/Необходимое-ПО)
   * [Порядок внесения изменений](https://github.com/gimalaj1/tss1/wiki/Порядок-внесения-изменений-в-конфигурацию)
   * [Порядок работы с тикетом](https://github.com/gimalaj1/tss1/wiki/Порядок-работы-с-тикетом)
