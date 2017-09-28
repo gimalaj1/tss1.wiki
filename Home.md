@@ -3,8 +3,6 @@
 
 Подробнее: http://infostart.ru/public/466085/
 
-[Постановка задачи](https://github.com/gimalaj1/tss1/wiki/Постановка-задачи)
 
-[Архитектура решения](https://github.com/gimalaj1/tss1/wiki/Архитектура)
 
 [Инструкции](https://github.com/gimalaj1/tss1/wiki/Инструкции) 
